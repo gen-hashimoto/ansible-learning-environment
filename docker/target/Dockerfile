@@ -4,7 +4,7 @@ FROM rockylinux:9
 # Install basic packages required for the target node
 RUN dnf -y update && \
     dnf -y install \
-        openssh-server sudo python3 && \
+    openssh-server sudo python3 && \
     dnf clean all
 
 # Configure SSH daemon and generate default host keys
