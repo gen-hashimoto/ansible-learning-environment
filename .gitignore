@@ -1,0 +1,34 @@
+# ============================
+# Ansible Lab Git Ignore File
+# ============================
+
+# SSH Keys (never commit any real keys)
+keys/*
+!keys/.gitkeep
+
+# Python cache (common for Ansible roles)
+__pycache__/
+*.pyc
+
+# Ansible retry files
+*.retry
+
+# VSCode settings
+.vscode/
+
+# Docker environment file
+.env
+
+# macOS metadata
+.DS_Store
+
+# Logs (avoid accidentally committing runtime logs)
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# JetBrains IDE
+.idea/

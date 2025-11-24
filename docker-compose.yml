@@ -1,0 +1,38 @@
+# docker-compose.yml
+services:
+  control:
+    build: 
+      context: .
+      dockerfile: docker/control/Dockerfile
+    container_name: ansible-control
+    hostname: control
+    volumes:
+      - ./ansible:/ansible # Mount Ansible project from host to container
+      - ./keys/ansible_lab_key:/home/ansible/.ssh/id_ed25519:ro # Mount private key as read-only
+    tty: true # Allocate a pseudo-TTY
+    stdin_open: true # Keep STDIN open for interactive sessions
+    networks:
+      - ansible_net
+      
+  target1:
+    build: 
+      context: .
+      dockerfile: docker/target/Dockerfile
+    container_name: ansible-target1
+    hostname: target1
+    networks:
+      - ansible_net
+      
+  target2:
+    build: 
+      context: .
+      dockerfile: docker/target/Dockerfile
+    container_name: ansible-target2
+    hostname: target2
+    networks:
+      - ansible_net
+
+networks:
+  ansible_net:
+    driver: bridge # Use Docker's default bridge network
+  
