@@ -1,7 +1,7 @@
 # docker-compose.yml
 services:
   control:
-    build: 
+    build:
       context: .
       dockerfile: docker/control/Dockerfile
     container_name: ansible-control
@@ -13,18 +13,18 @@ services:
     stdin_open: true # Keep STDIN open for interactive sessions
     networks:
       - ansible_net
-      
+
   target1:
-    build: 
+    build:
       context: .
       dockerfile: docker/target/Dockerfile
     container_name: ansible-target1
     hostname: target1
     networks:
       - ansible_net
-      
+
   target2:
-    build: 
+    build:
       context: .
       dockerfile: docker/target/Dockerfile
     container_name: ansible-target2
@@ -35,4 +35,3 @@ services:
 networks:
   ansible_net:
     driver: bridge # Use Docker's default bridge network
-  

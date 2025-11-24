@@ -3,9 +3,9 @@
 This repository provides a lightweight Ansible learning environment using Docker.  
 It sets up **one control node** and **two target nodes** for practicing:
 
-- inventory management  
-- playbook execution  
-- SSH-based automation  
+- inventory management
+- playbook execution
+- SSH-based automation
 
 ---
 
@@ -21,8 +21,8 @@ ssh-keygen -t ed25519 -f keys/ansible_lab_key
 
 Generated files:
 
-- `keys/ansible_lab_key` — private key  
-- `keys/ansible_lab_key.pub` — public key  
+- `keys/ansible_lab_key` — private key
+- `keys/ansible_lab_key.pub` — public key
 
 The file `keys/.gitkeep` exists only to ensure the directory is tracked by Git.
 
@@ -97,14 +97,14 @@ ansible_lab
 
 # 🐳 Docker Compose — Basic Operations
 
-| Task                           | Command                                    | Description |
-| ------------------------------ | ------------------------------------------- | ----------- |
-| **Start containers**           | `docker compose up -d`                      | Creates and starts services. Builds images if needed. |
-| **Stop & remove containers**   | `docker compose down`                       | Stops services and removes containers & networks. |
-| **Recreate containers**        | `docker compose up -d --force-recreate`     | Recreates containers without rebuilding images. |
-| **Rebuild images**             | `docker compose up -d --build`              | Rebuilds images before starting containers. Use after modifying Dockerfiles. |
-| **View logs**                  | `docker compose logs -f`                    | Streams logs from all services. |
-| **Check container status**     | `docker compose ps`                         | Shows running state of services. |
+| Task                         | Command                                 | Description                                                                  |
+| ---------------------------- | --------------------------------------- | ---------------------------------------------------------------------------- |
+| **Start containers**         | `docker compose up -d`                  | Creates and starts services. Builds images if needed.                        |
+| **Stop & remove containers** | `docker compose down`                   | Stops services and removes containers & networks.                            |
+| **Recreate containers**      | `docker compose up -d --force-recreate` | Recreates containers without rebuilding images.                              |
+| **Rebuild images**           | `docker compose up -d --build`          | Rebuilds images before starting containers. Use after modifying Dockerfiles. |
+| **View logs**                | `docker compose logs -f`                | Streams logs from all services.                                              |
+| **Check container status**   | `docker compose ps`                     | Shows running state of services.                                             |
 
 ---
 
