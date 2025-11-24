@@ -63,6 +63,7 @@ ansible_lab
 ├── .gitignore
 ├── README.md
 ├── ansible
+│   ├── ansible.cfg
 │   ├── inventories
 │   │   └── dev
 │   │       └── hosts.yml
@@ -72,7 +73,6 @@ ansible_lab
 │       └── example
 │           └── tasks
 │               └── main.yml
-├── ansible.cfg
 ├── docker
 │   ├── control
 │   │   └── Dockerfile
